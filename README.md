@@ -1,0 +1,1 @@
+# malgocraft-resourcepack
